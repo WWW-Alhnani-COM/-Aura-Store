@@ -6,7 +6,7 @@ type CartLine = { product:Product; quantity:number }
 const phone = '967781298408'
 const categories = [{id:'all',label:'الكل'},{id:'home',label:'المنزل'},{id:'beauty',label:'الجمال والعناية'},{id:'electronics',label:'إلكترونيات'},{id:'perfume',label:'العطور'},{id:'gifts',label:'هدايا'}]
 const products:Product[] = [
-{id:1,name:'طقم أكواب سيراميك أنيق',category:'home',price:8500,oldPrice:10500,image:'https://images.unsplash.com/photo-1514228742587-6b1558f核?auto=format&fit=crop&w=900&q=85'.replace('核',''),tag:'الأكثر طلباً',description:'لمسة هادئة لطاولتك اليومية، بتصميم بسيط وألوان دافئة.'},
+{id:1,name:'طقم أكواب سيراميك أنيق',category:'home',price:8500,oldPrice:10500,image:'https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85',tag:'الأكثر طلباً',description:'لمسة هادئة لطاولتك اليومية، بتصميم بسيط وألوان دافئة.'},
 {id:2,name:'مجموعة عناية بالبشرة',category:'beauty',price:12500,image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85',tag:'اختيار أورا',description:'مجموعة عناية يومية بتغليف أنيق لتكون جزءاً من روتينك الخاص.'},
 {id:3,name:'سماعة لاسلكية عصرية',category:'electronics',price:18000,image:'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85',description:'تصميم عملي وخفيف للاستماع أثناء العمل والتنقل.'},
 {id:4,name:'عطر بلمسة شرقية',category:'perfume',price:22000,oldPrice:26000,image:'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85',tag:'عرض خاص',description:'حضور أنيق بنفحات دافئة، مناسب للإهداء والاستخدام اليومي.'},
